@@ -85,6 +85,7 @@ Customized and shipped seven white-label enterprise products for overseas client
 
 ## 📫 Let's Connect
 
+- 🌐 **Portfolio:** [arifulhoque7.github.io](https://arifulhoque7.github.io)
 - 🔗 **LinkedIn:** [linkedin.com/in/arifulh](https://www.linkedin.com/in/arifulh/)
 - 📧 **Email:** [hoquea57@gmail.com](mailto:hoquea57@gmail.com)
 - 🌐 **GitHub:** [github.com/arifulhoque7](https://github.com/arifulhoque7)
