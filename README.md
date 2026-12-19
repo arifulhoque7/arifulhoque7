@@ -23,7 +23,7 @@
 ## 💼 Work Highlights
 
 **🏢 weDevs** · *Software Engineer II*
-Own the AI layer across a WordPress product line with **34,000+ active installs** and **10,000+ paying customers**: the AI Form Builder in **WP User Frontend**, AI generators in **WP Project Manager**, AI summaries and vision-model image analysis in **weDocs**, and the React CV-analysis interface in **WP ERP**. Rebuilt WP ERP's HRM admin from Vue to React on a new `erp/v2` REST API, shipped in **WP ERP 2.0.0**. Built **FlyHR** end to end, took it solo through the WordPress.org review to publication, and shipped **FlyHR 1.0.0** (free + Pro).
+Own the AI layer across a WordPress product line with **33,000+ active installs** and **10,000+ paying customers**: the AI Form Builder in **WP User Frontend**, AI generators in **WP Project Manager**, AI summaries and vision-model image analysis in **weDocs**, and the React CV-analysis interface in **WP ERP**. Rebuilt WP ERP's HRM admin from Vue to React on a new `erp/v2` REST API, shipped in **WP ERP 2.0.0**. Built **FlyHR** end to end, took it solo through the WordPress.org review to publication, and shipped **FlyHR 1.0.0** (free + Pro).
 
 **🧪 SaaS from scratch** · *Laravel + Inertia/React*
 **FlyForms** (workspace tenancy, plan entitlements with usage metering, conditional-logic engine, response analytics, embeds) and **Sellbuddy** (multi-tenant subdomain storefronts, theme editor, per-shop RTL localization, Forge deploys).
@@ -48,7 +48,7 @@ Customized and shipped seven white-label enterprise products for overseas client
 | **Frontend** | React, Next.js, Vue.js, Inertia.js, Tailwind CSS, TypeScript |
 | **Database** | PostgreSQL, MySQL, Redis |
 | **CI/CD & Testing** | GitHub Actions, Playwright, Pest/PHPUnit, PHPCS, WordPress.org SVN |
-| **Integrations** | bKash, Nagad, SSLCommerz, PayPal, Twilio |
+| **Integrations** | Stripe (webhooks, refunds, coupons), PayPal, Razorpay, bKash, Nagad, SSLCommerz, Twilio |
 | **DevOps & Infra** | Docker, Nginx, DigitalOcean, Laravel Forge |
 
 ---
@@ -66,12 +66,12 @@ Customized and shipped seven white-label enterprise products for overseas client
 
 | Release | Date | My part |
 | --- | --- | --- |
-| **FlyHR 1.0.0** + Pro 1.0.0 | Nov 2026 | Built the plugin and cut the release |
+| **WP User Frontend 4.3.16** + Pro 4.2.21 | Dec 2026 | Security release: hardened Stripe payments, coupons and webhooks |
+| **FlyCRM 1.4.0** + Pro 1.4.0 | Dec 2026 | Cut the release |
+| **FlyHR 1.0.1** + Pro 1.0.1 | Dec 2026 | Built the plugin and cut the release |
+| **WP Project Manager 4.1.3** + Pro 4.1.3 | Dec 2026 | Cut the release |
 | **WP ERP 2.0.0** + Pro 2.0.0 | Nov 2026 | HRM admin rebuilt in React on the new `erp/v2` REST API |
-| **WP User Frontend 4.3.15** + Pro 4.2.20 | Nov 2026 | Cut the release |
-| **WP Project Manager 4.1.2** + Pro 4.1.2 | Oct 2026 | Cut the release |
 | **weDocs 2.6.1** + Pro 1.4.1 | Oct 2026 | Cut the release |
-| **FlyCRM 1.1.1** + Pro 1.1.1 | Sep 2026 | Cut the release |
 
 ---
 
