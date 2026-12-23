@@ -14,7 +14,7 @@
 - 🧠 **RAG from the ground up**: PostgreSQL with pgvector, embedding and vector-search services, IVFFlat cosine indexes, answers generated over retrieved context
 - ⚙️ **Backend architecture**: systems that hold up under real load, API redesigns and query optimization
 - 🎨 **Legacy modernization**: rebuilt a Vue admin in React on a new REST API, and restyled a product line onto a shared design system
-- 🚢 **Release engineering**: cut 69 of the 140 tagged releases across the product line in the last 12 months, plus the WordPress.org SVN and GitHub Actions pipelines behind them
+- 🚢 **Release engineering**: cut 77 of the 145 tagged releases across the product line in the last 12 months, plus the WordPress.org SVN and GitHub Actions pipelines behind them
 - 🔒 **Security**: patched SQL injection, broken access control, sensitive-data exposure and shortcode-execution bugs across a plugin suite
 - 🧩 **Full ownership**: shipped complete SaaS platforms from scratch: schema, APIs, frontend, deployment
 
@@ -23,10 +23,10 @@
 ## 💼 Work Highlights
 
 **🏢 weDevs** · *Software Engineer II*
-Own the AI layer across a WordPress product line with **33,000+ active installs** and **10,000+ paying customers**: the AI Form Builder in **WP User Frontend**, AI generators in **WP Project Manager**, AI summaries and vision-model image analysis in **weDocs**, and the React CV-analysis interface in **WP ERP**. Rebuilt WP ERP's HRM admin from Vue to React on a new `erp/v2` REST API, shipped in **WP ERP 2.0.0**. Built **FlyHR** end to end, took it solo through the WordPress.org review to publication, and shipped **FlyHR 1.0.0** (free + Pro).
+Own the AI layer across a WordPress product line with **32,000+ active installs** and **10,000+ paying customers**: the AI Form Builder in **WP User Frontend**, AI generators in **WP Project Manager**, vision-model image analysis and an MCP server in **weDocs**, and the React CV-analysis interface in **WP ERP**. Rebuilt WP ERP's HRM admin from Vue to React on a new `erp/v2` REST API, shipped in **WP ERP 2.0.0**. Built **FlyHR** end to end, took it solo through the WordPress.org review to publication, and shipped **FlyHR 1.0.1** (free + Pro) with an MCP server that lets AI assistants work with HR data. Hardened Stripe and PayPal payments in **WP User Frontend**, released in December 2026.
 
 **🧪 SaaS from scratch** · *Laravel + Inertia/React*
-**FlyForms** (workspace tenancy, plan entitlements with usage metering, conditional-logic engine, response analytics, embeds) and **Sellbuddy** (multi-tenant subdomain storefronts, theme editor, per-shop RTL localization, Forge deploys).
+The original **FlyForms** (workspace tenancy, plan entitlements with usage metering, conditional-logic engine, response analytics, embeds) and **Sellbuddy** (multi-tenant subdomain storefronts, theme editor, per-shop RTL localization, Forge deploys).
 
 **🤖 TubeOnAI** · *Senior Full Stack Developer*
 Redesigned backend architecture and REST APIs, rebuilding the user endpoints in a dedicated API-optimization pass, and shipped a public Developer API. Built the AI content pipeline: detail and tone modes, mind maps, timestamped transcripts, Azure OpenAI alongside bring-your-own-key paths.
@@ -43,7 +43,7 @@ Customized and shipped seven white-label enterprise products for overseas client
 
 | Area | Tools & Frameworks |
 | ------------- | ----------------------------------------------------------------- |
-| **AI & LLM** | OpenAI, Anthropic Claude, Google Gemini, Azure OpenAI, pgvector/RAG, prompt design |
+| **AI & LLM** | OpenAI, Anthropic Claude, Google Gemini, Azure OpenAI, pgvector/RAG, MCP servers, prompt design |
 | **Backend** | PHP, Laravel, Node.js, WordPress, REST API Design |
 | **Frontend** | React, Next.js, Vue.js, Inertia.js, Tailwind CSS, TypeScript |
 | **Database** | PostgreSQL, MySQL, Redis |
@@ -66,10 +66,9 @@ Customized and shipped seven white-label enterprise products for overseas client
 
 | Release | Date | My part |
 | --- | --- | --- |
+| **WP Project Manager 4.2.0** + Pro 4.2.0 | Dec 2026 | Security release: project access and private tasks |
 | **WP User Frontend 4.3.16** + Pro 4.2.21 | Dec 2026 | Security release: hardened Stripe payments, coupons and webhooks |
-| **FlyCRM 1.4.0** + Pro 1.4.0 | Dec 2026 | Cut the release |
-| **FlyHR 1.0.1** + Pro 1.0.1 | Dec 2026 | Built the plugin and cut the release |
-| **WP Project Manager 4.1.3** + Pro 4.1.3 | Dec 2026 | Cut the release |
+| **FlyHR 1.0.1** + Pro 1.0.1 | Dec 2026 | Built the plugin and its MCP server, cut the release |
 | **WP ERP 2.0.0** + Pro 2.0.0 | Nov 2026 | HRM admin rebuilt in React on the new `erp/v2` REST API |
 | **weDocs 2.6.1** + Pro 1.4.1 | Oct 2026 | Cut the release |
 
