@@ -1,59 +1,65 @@
-# 👋 Hi, I'm **Ariful Hoque**
+# Hi, I'm **Ariful Hoque**
 
-**Software Engineer II** with **5+ years** building and scaling SaaS platforms, ERP systems and AI-integrated products. I don't just write code: I own systems, make architecture decisions, and ship things that run in production for tens of thousands of users.
+**Software Engineer II** who builds products that make businesses money. **10,000+ paying customers** use the features I built. **32,000+ free users** sit in the conversion funnel. I shipped **more than half the company's releases** last year.
 
-🔭 Currently owning the AI layer and release engineering at **weDevs**
-🎓 Pursuing **MSc in CSE at BUET**
-💬 Backend architecture · AI/LLM integration · RAG · Release engineering
+Currently at **weDevs**, where I work across 11 products. Pursuing **MSc in CSE at BUET**.
 
 ---
 
-## 🚀 What I Bring to the Table
+## What I've Done for Businesses
 
-- 🤖 **AI in production, not demos**: LLM features behind a multi-provider abstraction spanning OpenAI, Anthropic Claude and Google Gemini, shipped to paying customers
-- 🧠 **RAG from the ground up**: PostgreSQL with pgvector, embedding and vector-search services, IVFFlat cosine indexes, answers generated over retrieved context
-- ⚙️ **Backend architecture**: systems that hold up under real load, API redesigns and query optimization
-- 🎨 **Legacy modernization**: rebuilt a Vue admin in React on a new REST API, and restyled a product line onto a shared design system
-- 🚢 **Release engineering**: cut 77 of the 145 tagged releases across the product line in the last 12 months, plus the WordPress.org SVN and GitHub Actions pipelines behind them
-- 🔒 **Security**: patched SQL injection, broken access control, sensitive-data exposure and shortcode-execution bugs across a plugin suite
-- 🧩 **Full ownership**: shipped complete SaaS platforms from scratch: schema, APIs, frontend, deployment
-
----
-
-## 💼 Work Highlights
-
-**🏢 weDevs** · *Software Engineer II*
-Own the AI layer across a WordPress product line with **32,000+ active installs** and **10,000+ paying customers**: the AI Form Builder in **WP User Frontend**, AI generators in **WP Project Manager**, vision-model image analysis and an MCP server in **weDocs**, and the React CV-analysis interface in **WP ERP**. Rebuilt WP ERP's HRM admin from Vue to React on a new `erp/v2` REST API, shipped in **WP ERP 2.0.0**. Built **FlyHR** end to end, took it solo through the WordPress.org review to publication, and shipped **FlyHR 1.0.1** (free + Pro) with an MCP server that lets AI assistants work with HR data. Hardened Stripe and PayPal payments in **WP User Frontend**, released in December 2026.
-
-**🧪 SaaS from scratch** · *Laravel + Inertia/React*
-The original **FlyForms** (workspace tenancy, plan entitlements with usage metering, conditional-logic engine, response analytics, embeds) and **Sellbuddy** (multi-tenant subdomain storefronts, theme editor, per-shop RTL localization, Forge deploys).
-
-**🤖 TubeOnAI** · *Senior Full Stack Developer*
-Redesigned backend architecture and REST APIs, rebuilding the user endpoints in a dedicated API-optimization pass, and shipped a public Developer API. Built the AI content pipeline: detail and tone modes, mind maps, timestamped transcripts, Azure OpenAI alongside bring-your-own-key paths.
-
-**⚙️ Nextbit Technologies** · *Software Engineer*
-Built **WCStudio**, a complete SaaS platform for WordPress website building, from scratch in Laravel: snapshot management and server provisioning comparable to FlyWP and XCloud.
-
-**🧰 Bdtask** · *PHP Developer*
-Customized and shipped seven white-label enterprise products for overseas clients: a multi-branch hospital system with Arabic RTL, GOLD Business ERP with real-time gold pricing, restaurant and POS platforms, bus reservation, and multi-branch hotel accounts with branch-to-main sync.
+- **Built AI features that 10,000+ customers pay for**: an AI Form Builder that turns a text description into a working form (WP User Frontend), AI task generators (WP Project Manager), AI-powered doc search (weDocs), and AI CV scoring for recruiters (WP ERP). These are production features behind real paywalls, not demos.
+- **Shipped 77 of 145 product releases in 12 months**: more than half the company's total output. I built the CI/CD pipelines and test suites that make this pace sustainable.
+- **Launched two new revenue products from scratch**: Sellbuddy (sellbuddy.co), where each client gets their own online storefront with per-workspace billing; and FlyForms (flyforms.co), a form builder SaaS with usage metering and plan-based pricing.
+- **Delivered seven enterprise products to overseas clients** at Bdtask: a 15-month hospital management system for Saudi Arabia, a gold trading ERP with live market pricing, three restaurant/POS deployments, a bus ticketing system and a hotel accounting platform.
+- **Protected customer payment data**: hardened Stripe and PayPal integrations, patched SQL injection and data exposure bugs before they were exploited.
+- **Cut manual processing time by 25%** at App Atlantis by rebuilding reporting dashboards.
 
 ---
 
-## 🛠️ Tech Stack
+## Work Highlights
 
-| Area | Tools & Frameworks |
-| ------------- | ----------------------------------------------------------------- |
-| **AI & LLM** | OpenAI, Anthropic Claude, Google Gemini, Azure OpenAI, pgvector/RAG, MCP servers, prompt design |
-| **Backend** | PHP, Laravel, Node.js, WordPress, REST API Design |
+**weDevs** -- Software Engineer II (2,984 commits across 11 products in 9 months)
+- Built AI features used by **10,000+ paying customers** and **32,000+ free users**
+- Rebuilt WP ERP's admin in React, shipped as **WP ERP 2.0.0**, giving HR teams a faster workflow
+- Built and published **FlyHR** solo on WordPress.org (zero to 1.0.1, free and Pro)
+- Hardened payment security in **WP User Frontend** (December 2026 release)
+- **Cut 77 of 145 releases** in 12 months
+
+**weDevs** -- Software Engineer (1,272 commits across 4 products in 11 months)
+- Built the **AI Form Builder** from zero for WP User Frontend
+- Built **AI-powered doc search** for weDocs SaaS (vector search over customer docs)
+- Fixed five security vulnerabilities across the product suite
+
+**TubeOnAI** -- Senior Full Stack Developer
+- Shipped a **public Developer API**, opening the product to third-party integrations
+- Built the core **AI content pipeline**: video in, summaries and transcripts out
+
+**Nextbit Technologies** -- Software Engineer
+- Built **WCStudio from scratch**: a SaaS for building and hosting WordPress sites
+
+**Bdtask** -- PHP Developer
+- **Seven enterprise products delivered** to paying overseas clients
+- **15-month hospital system** for Lavender World Medical Clinics, Saudi Arabia
+- **GOLD Business ERP** with real-time gold pricing for retail decisions
+
+---
+
+## Tech Stack
+
+| Area | What I Use |
+| --- | --- |
+| **AI & LLM** | OpenAI, Anthropic Claude, Google Gemini, Azure OpenAI, pgvector/RAG, MCP servers |
+| **Backend** | PHP, Laravel, Node.js, WordPress, REST APIs |
 | **Frontend** | React, Next.js, Vue.js, Inertia.js, Tailwind CSS, TypeScript |
 | **Database** | PostgreSQL, MySQL, Redis |
 | **CI/CD & Testing** | GitHub Actions, Playwright, Pest/PHPUnit, PHPCS, WordPress.org SVN |
-| **Integrations** | Stripe (webhooks, refunds, coupons), PayPal, Razorpay, bKash, Nagad, SSLCommerz, Twilio |
-| **DevOps & Infra** | Docker, Nginx, DigitalOcean, Laravel Forge |
+| **Payments** | Stripe, PayPal, Razorpay, bKash, Nagad, SSLCommerz |
+| **DevOps** | Docker, Nginx, DigitalOcean, Laravel Forge |
 
 ---
 
-## 📦 Shipped on WordPress.org
+## Shipped on WordPress.org
 
 [![WP User Frontend](https://img.shields.io/wordpress/plugin/installs/wp-user-frontend?label=WP%20User%20Frontend&style=flat-square)](https://wordpress.org/plugins/wp-user-frontend/)
 [![WP Project Manager](https://img.shields.io/wordpress/plugin/installs/wedevs-project-manager?label=WP%20Project%20Manager&style=flat-square)](https://wordpress.org/plugins/wedevs-project-manager/)
@@ -62,19 +68,19 @@ Customized and shipped seven white-label enterprise products for overseas client
 [![FlyHR](https://img.shields.io/wordpress/plugin/v/flyhr?label=FlyHR&style=flat-square)](https://wordpress.org/plugins/flyhr/)
 [![FlyCRM](https://img.shields.io/wordpress/plugin/v/flycrm?label=FlyCRM&style=flat-square)](https://wordpress.org/plugins/flycrm/)
 
-### 🏷️ Recent releases
+### Recent releases
 
-| Release | Date | My part |
+| Release | Date | What it did for the business |
 | --- | --- | --- |
-| **WP Project Manager 4.2.0** + Pro 4.2.0 | Dec 2026 | Security release: project access and private tasks |
-| **WP User Frontend 4.3.16** + Pro 4.2.21 | Dec 2026 | Security release: hardened Stripe payments, coupons and webhooks |
-| **FlyHR 1.0.1** + Pro 1.0.1 | Dec 2026 | Built the plugin and its MCP server, cut the release |
-| **WP ERP 2.0.0** + Pro 2.0.0 | Nov 2026 | HRM admin rebuilt in React on the new `erp/v2` REST API |
-| **weDocs 2.6.1** + Pro 1.4.1 | Oct 2026 | Cut the release |
+| **WP Project Manager 4.2.0** | Dec 2026 | Closed data leaks that exposed private tasks to unauthorized users |
+| **WP User Frontend 4.3.16** | Dec 2026 | Hardened Stripe/PayPal payments, protecting customer revenue |
+| **FlyHR 1.0.1** | Dec 2026 | New product launch: HR plugin with AI assistant integration |
+| **WP ERP 2.0.0** | Nov 2026 | Faster HR admin for 4,000+ businesses |
+| **weDocs 2.6.1** | Oct 2026 | Knowledge base improvements for 4,000+ sites |
 
 ---
 
-## 📊 GitHub Stats
+## GitHub Stats
 
 ![Ariful's GitHub stats](https://github-readme-stats.vercel.app/api?username=arifulhoque7&show_icons=true&theme=tokyonight&hide_border=true)
 
@@ -82,13 +88,8 @@ Customized and shipped seven white-label enterprise products for overseas client
 
 ---
 
-## 📫 Let's Connect
+## Let's Connect
 
-- 🌐 **Portfolio:** [arifulhoque7.github.io](https://arifulhoque7.github.io)
-- 🔗 **LinkedIn:** [linkedin.com/in/arifulh](https://www.linkedin.com/in/arifulh/)
-- 📧 **Email:** [hoquea57@gmail.com](mailto:hoquea57@gmail.com)
-- 🌐 **GitHub:** [github.com/arifulhoque7](https://github.com/arifulhoque7)
-
----
-
-> If you need someone who thinks in systems, ships fast and takes full ownership, let's talk. 🚀
+- **Portfolio:** [arifulhoque7.github.io](https://arifulhoque7.github.io)
+- **LinkedIn:** [linkedin.com/in/arifulh](https://www.linkedin.com/in/arifulh/)
+- **Email:** [hoquea57@gmail.com](mailto:hoquea57@gmail.com)
